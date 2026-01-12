@@ -13,7 +13,7 @@ Simple number guessing game with REST API built with FastAPI and MySQL.
 ### Installation
 ```bash
 # Clone repository
-git clone https://github.com/hayzam98/guess-the-number.git
+git clone git@github.com:hayzam98/guess-the-number.git
 cd guess-the-number
 
 # Create virtual environment
